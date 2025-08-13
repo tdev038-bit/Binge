@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Hinge‑ish • Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">Hinge‑ish</div>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-view="discover" aria-selected="true">Discover</button>
+    <button class="tab" data-view="matches" aria-selected="false">Matches</button>
+    <button class="tab" data-view="chat" aria-selected="false">Chat</button>
+    <button class="tab" data-view="profile" aria-selected="false">Profile</button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <!-- Discover -->
+  <section id="view-discover" class="view active">
+    <div class="filters">
+      <label>City <input id="f-city" placeholder="e.g., Mumbai"></label>
+      <label>Age <input type="number" id="f-min" min="18" max="99" placeholder="18">–<input type="number" id="f-max" min="18" max="99" placeholder="30"></label>
+      <button id="f-apply" class="btn pill">Apply</button>
+      <button id="f-reset" class="btn pill subtle">Reset</button>
+    </div>
+    <div id="card-stack" class="stack" aria-live="polite"></div>
+    <div class="actions">
+      <button id="btn-rewind" class="circle" title="Rewind">↩</button>
+      <button id="btn-pass"   class="circle" title="Pass">✖</button>
+      <button id="btn-super"  class="circle" title="Super Like">★</button>
+      <button id="btn-like"   class="circle" title="Like">❤</button>
+    </div>
+    <p class="hint">Swipe left/right, tap photos to see more, or open a profile.</p>
+  </section>
+
+  <!-- Matches -->
+  <section id="view-matches" class="view">
+    <h2>Your Matches</h2>
+    <ul id="matches-list" class="list"></ul>
+  </section>
+
+  <!-- Chat -->
+  <section id="view-chat" class="view">
+    <h2>Chat</h2>
+    <div class="chat">
+      <aside id="chat-threads" class="threads"></aside>
+      <div class="room">
+        <div id="chat-history" class="history"></div>
+        <form id="chat-form" class="compose">
+          <input id="chat-input" placeholder="Type a message…" autocomplete="off">
+          <button class="btn" type="submit">Send</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profile -->
+  <section id="view-profile" class="view">
+    <h2>My Profile</h2>
+    <form id="me-form" class="form">
+      <label>Name <input id="me-name" required></label>
+      <label>Age <input id="me-age" type="number" min="18" max="99" required></label>
+      <label>City <input id="me-city"></label>
+      <label>Bio <textarea id="me-bio" rows="3"></textarea></label>
+      <label>Photo URL <input id="me-photo" placeholder="https://picsum.photos/seed/me/800/1100"></label>
+      <button class="btn primary" type="submit">Save</button>
+    </form>
+    <details class="muted"><summary>About this demo</summary>
+      <p>All data lives in your browser using localStorage. This is not a real service.</p>
+    </details>
+  </section>
+</main>
+
+<!-- Profile Modal -->
+<dialog id="modal">
+  <div class="modal">
+    <button id="modal-close" class="close">✕</button>
+    <div id="modal-content"></div>
+  </div>
+</dialog>
+
+<footer class="foot">
+  <a href="index.html">Home</a> • <a href="#" id="reset">Reset data</a>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

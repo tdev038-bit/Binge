@@ -1,0 +1,106 @@
+[
+  {
+    "id": 201,
+    "name": "Aarav",
+    "age": 23,
+    "city": "Mumbai",
+    "bio": "Coffee, cricket, and clean code.",
+    "photos": [
+      "https://picsum.photos/seed/aarav1/900/1200",
+      "https://picsum.photos/seed/aarav2/900/1200",
+      "https://picsum.photos/seed/aarav3/900/1200"
+    ],
+    "prompts": [
+      {
+        "q": "Two truths and a lie",
+        "a": "I can cook biryani, I love horror films, I've never been to Goa."
+      },
+      {
+        "q": "Green flags",
+        "a": "Punctuality, kindness, curiosity."
+      }
+    ],
+    "likesYou": true
+  },
+  {
+    "id": 202,
+    "name": "Ira",
+    "age": 22,
+    "city": "Delhi",
+    "bio": "Design student. I draw, I hike, I bake.",
+    "photos": [
+      "https://picsum.photos/seed/ira1/900/1200",
+      "https://picsum.photos/seed/ira2/900/1200"
+    ],
+    "prompts": [
+      {
+        "q": "Unusual skills",
+        "a": "I can identify fonts in the wild."
+      },
+      {
+        "q": "Perfect Sunday",
+        "a": "Sketching at Lodhi Garden + chai."
+      }
+    ],
+    "likesYou": false
+  },
+  {
+    "id": 203,
+    "name": "Kabir",
+    "age": 24,
+    "city": "Bengaluru",
+    "bio": "Full\u2011stack dev. Ask me about React.",
+    "photos": [
+      "https://picsum.photos/seed/kabir1/900/1200",
+      "https://picsum.photos/seed/kabir2/900/1200",
+      "https://picsum.photos/seed/kabir3/900/1200"
+    ],
+    "prompts": [
+      {
+        "q": "Most spontaneous thing",
+        "a": "Booked a night bus and coded from a beach shack."
+      }
+    ],
+    "likesYou": true
+  },
+  {
+    "id": 204,
+    "name": "Meera",
+    "age": 21,
+    "city": "Pune",
+    "bio": "Books, badminton, and beaches.",
+    "photos": [
+      "https://picsum.photos/seed/meera1/900/1200",
+      "https://picsum.photos/seed/meera2/900/1200"
+    ],
+    "prompts": [
+      {
+        "q": "Pet peeves",
+        "a": "People who skip book endings."
+      },
+      {
+        "q": "Let\u2019s make sure we",
+        "a": "Plan at least one goofy date a month."
+      }
+    ],
+    "likesYou": false
+  },
+  {
+    "id": 205,
+    "name": "Zoya",
+    "age": 23,
+    "city": "Kolkata",
+    "bio": "Photographer. Street + portraits.",
+    "photos": [
+      "https://picsum.photos/seed/zoya1/900/1200",
+      "https://picsum.photos/seed/zoya2/900/1200"
+    ],
+    "prompts": [
+      {
+        "q": "Biggest risk taken",
+        "a": "Quit a job to backpack the Northeast."
+      }
+    ],
+    "likesYou": true
+  }
+]
